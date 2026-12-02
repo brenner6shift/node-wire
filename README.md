@@ -1,2 +1,5 @@
 # node-wire
-Lightweight Erlang utilities and helpers (node-wire)
+
+Lightweight `Erlang` utilities maintained by @brenner6shift.
+
+- Focus: Maintaining internal platforms, CI pipelines, and release automation.
